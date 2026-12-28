@@ -1,0 +1,32 @@
+INVITACIÓN DE BODA — Olivia & Daniel
+====================================
+Abrí index.html con doble clic. No necesita instalar nada ni internet.
+
+1) FOTOS -> copialas dentro de la carpeta  img/  con estos nombres:
+
+   Archivo            Dónde aparece                      Proporción sugerida
+   -----------------  ---------------------------------  -------------------
+   pareja.jpg         Foto principal (arco)              vertical 1:2
+   jardin-noche.jpg   Pie del panel 1                    horizontal 16:9
+   villa.jpg          Lugar (El lugar)                      vertical 5:6
+   galeria-1.jpg      Galería, arriba izquierda          vertical 3:4
+   galeria-2.jpg      Galería, arriba derecha            vertical 3:4
+   galeria-3.jpg      Galería, abajo izquierda           vertical 3:4
+   galeria-4.jpg      Galería, centro derecha            casi cuadrada
+   galeria-5.jpg      Galería, abajo derecha (manos)     horizontal 4:3
+   gracias.jpg        "¡Gracias!" (final)                casi cuadrada
+   qr.png (opcional)  Reemplaza el QR automático         cuadrada
+
+   También sirven .jpeg, .png o .webp. Las fotos se recortan solas.
+   Mientras falte una, se ve un recuadro con el nombre esperado.
+
+2) MÚSICA -> copiá tu canción como  audio/musica.mp3
+   Empieza al tocar el corazón de la portada (los navegadores no permiten
+   que suene sola). El botón redondo la pausa.
+
+3) DATOS -> en  js/config.js  cambiás fecha, enlace del mapa,
+   dirección del QR, enlace de "más fotos" y volumen.
+   Los nombres y textos se cambian en  index.html.
+
+Ojo: en Windows, con "ocultar extensiones" activado, no escribas
+".jpg" o ".mp3" de más (quedaría pareja.jpg.jpg).
